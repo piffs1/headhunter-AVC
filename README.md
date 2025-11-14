@@ -1,4 +1,4 @@
-#  Плагин для Google Chrome для скрытия просмотров вакансии на headhunter.ru (hh.ru) | Anti-View-Counter
+# Плагин для Google Chrome для скрытия просмотров вакансии на headhunter.ru (hh.ru) | Anti-View-Counter
 
 Плагин убирает количество просматривающих вакансии на сайте hh.ru как в рисунках ниже:
 
