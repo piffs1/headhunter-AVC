@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "Скрытие лишнего напряжения от hh.ru",
+  "version": "1.0",
+  "description": "Скрывает надписи сколько людей смотрят вакансию",
+  "permissions": ["storage"],
+  "content_scripts": [
+    {
+      "matches": ["https://hh.ru/*"],
+      "js": ["content.js"],
+      "run_at": "document_start",
+      "css": ["content.css"]
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Сокрытие лишнего напряжения"
+  }
+}

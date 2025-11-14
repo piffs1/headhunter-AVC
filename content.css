@@ -1,0 +1,9 @@
+/* Скрываем оба типа параграфов и блок "Сейчас смотрят" */
+/*пробовал через p:contains, но страница вообще перестала грузиться*/
+/*Хотел сделать через переключатель, но к сожалению тогда плагин скрывал параграфы после полной подгрузки, благодаря
+display:none !important начало скрывать СРАЗУ при загрузке страницы*/
+.magritte-text___pbpft_4-3-1.magritte-text_style-secondary___1IU11_4-3-1.magritte-text_typography-label-3-regular___Nhtlp_4-3-1,
+.magritte-text___pbpft_4-3-1.magritte-text_style-tertiary___ANX5P_4-3-1.magritte-text_typography-label-4-regular___E5l2b_4-3-1,
+.noprint p {
+    display: none !important;
+}
